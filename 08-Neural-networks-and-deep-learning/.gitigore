@@ -1,5 +1,5 @@
-data/
-data.zip
-.venv/
-__pycache__/
-.ipynb_checkpoints/
+08-Neural-networks-and-deep-learning/data/
+08-Neural-networks-and-deep-learning/data.zip
+08-Neural-networks-and-deep-learning/.venv/
+08-Neural-networks-and-deep-learning/__pycache__/
+08-Neural-networks-and-deep-learning/.ipynb_checkpoints/
